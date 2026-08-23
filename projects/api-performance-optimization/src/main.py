@@ -4,6 +4,8 @@ from src.core.config import get_settings
 from src.core.database import init_db
 from src.api.v1.benchmarks import router as bench_router
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 

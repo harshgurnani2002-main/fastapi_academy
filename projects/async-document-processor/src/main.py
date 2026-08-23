@@ -4,6 +4,8 @@ from src.core.config import get_settings
 from src.core.exceptions import AppException, app_exception_handler
 from src.api.router import api_v1_router
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 
